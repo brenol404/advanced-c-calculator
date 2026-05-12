@@ -1,0 +1,12 @@
+# Arquivos compilados
+*.exe
+*.out
+*.o
+calculator
+
+# Arquivos gerados pelo programa
+history.txt
+
+# Arquivos de Sistema / IDE
+.vscode/
+.DS_Store
